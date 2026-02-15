@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coral Splash | Refreshing Tropical Drinks</title>
+    <style>
+        /* Modern Tropical Palette */
+        :root {
+            --coral-primary: #FF7F50;
+            --turquoise-accent: #40E0D0;
+            --ocean-dark: #008B8B;
+            --sand-white: #F9F9F9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: var(--sand-white);
+            color: #333;
+        }
+
+        /* Fixed Header */
+        header {
+            background-color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--coral-primary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--coral-primary);
+        }
+
+        /* Hero Section Body */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(135deg, var(--coral-primary), var(--turquoise-accent));
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            background-color: white;
+            color: var(--coral-primary);
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Coral Splash 🍹</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Our Drinks</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <h1>Dive Into Flavor</h1>
+            <p>Experience the ultimate tropical refresh with Coral Splash. Our handcrafted drinks bring the beach vibe straight to your hand.</p>
+            <a href="#menu" class="cta-button">Explore the Menu</a>
+        </section>
+    </main>
+
+</body>
+</html>
